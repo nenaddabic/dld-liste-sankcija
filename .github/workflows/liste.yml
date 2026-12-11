@@ -1,0 +1,53 @@
+name: Liste sankcija
+
+# Dva puta dnevno (u 02:00 i 14:00 po zimskom, 03:00 i 15:00 po ljetnjem vremenu u Crnoj Gori)
+# i ručno (Actions → Liste sankcija → Run workflow).
+on:
+  schedule:
+    - cron: '0 1 * * *'
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: liste-sankcija
+  cancel-in-progress: false
+
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Preuzmi i sažmi liste
+        id: liste
+        env:
+          LISTE_KLJUC_PEM: ${{ secrets.LISTE_KLJUC_PEM }}
+        run: dotnet run --project alat/DldListe -c Release -- --izlaz izlaz --stanje stanje
+
+      - name: Novo izdanje (samo kad se liste promijene)
+        if: steps.liste.outputs.promjena == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ steps.liste.outputs.izdanje }}" \
+            izlaz/liste.json.gz izlaz/manifest.json izlaz/manifest.sig \
+            --title "Liste sankcija ${{ steps.liste.outputs.izdanje }}" \
+            --notes-file izlaz/opis.md --latest
+
+      - name: Upiši stanje (Dld.exe čita stanje/manifest.json)
+        run: |
+          mkdir -p stanje
+          cp izlaz/manifest.json izlaz/manifest.sig stanje/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stanje
+          git commit -m "Stanje lista ${{ steps.liste.outputs.provjereno }}" || echo "Nema izmjena u stanju."
+          git push

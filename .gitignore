@@ -1,0 +1,6 @@
+bin/
+obj/
+izlaz/
+*.pem
+!kljuc/javni.pem
+.vs/
