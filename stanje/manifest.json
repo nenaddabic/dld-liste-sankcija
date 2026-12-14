@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "provjereno": "2026-12-13T14:07:18Z",
+  "provjereno": "2026-12-14T04:03:15Z",
   "izdanje": "liste-20261211-1440",
   "izdanjeNapravljeno": "2026-12-11T14:40:59Z",
   "fajl": "liste.json.gz",
@@ -14,7 +14,7 @@
       "naziv": "Savjet bezbjednosti UN — zbirna lista sankcija",
       "izvor": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
       "datumListe": "2026-12-13",
-      "preuzeto": "2026-12-13T14:07:18Z",
+      "preuzeto": "2026-12-14T04:03:15Z",
       "zapisa": 1008,
       "sha256Izvora": "c0c3f9a04b15b5fbda1f30ec2b9091bf0a3cd4bfc833f4fb92c016e42756341e"
     },
@@ -23,7 +23,7 @@
       "naziv": "Evropska unija — zbirna lista finansijskih sankcija (FSF)",
       "izvor": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
       "datumListe": "2026-12-10",
-      "preuzeto": "2026-12-13T14:07:18Z",
+      "preuzeto": "2026-12-14T04:03:15Z",
       "zapisa": 6443,
       "sha256Izvora": "535dc79f649c22c939b4e8248bdbf5bacd12da3c220af627bba43a66b72449b4"
     },
@@ -32,7 +32,7 @@
       "naziv": "SAD, OFAC — lista SDN",
       "izvor": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML",
       "datumListe": "2026-12-10",
-      "preuzeto": "2026-12-13T14:07:18Z",
+      "preuzeto": "2026-12-14T04:03:15Z",
       "zapisa": 17729,
       "sha256Izvora": "741826d2ddc3ec608c71eaa76b39031020dfd82808036b88aaff607ade464682"
     },
@@ -41,7 +41,7 @@
       "naziv": "SAD, OFAC — zbirna lista ostalih (non-SDN)",
       "izvor": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/CONSOLIDATED.XML",
       "datumListe": "2026-11-04",
-      "preuzeto": "2026-12-13T14:07:18Z",
+      "preuzeto": "2026-12-14T04:03:15Z",
       "zapisa": 486,
       "sha256Izvora": "f1a476865ce79b6c7e5ecdb9f5e82eb3bbfc0e1744dc48cea181449366180f17"
     },
@@ -50,7 +50,7 @@
       "naziv": "Ujedinjeno Kraljevstvo — UK Sanctions List",
       "izvor": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
       "datumListe": "2026-12-11",
-      "preuzeto": "2026-12-13T14:07:18Z",
+      "preuzeto": "2026-12-14T04:03:15Z",
       "zapisa": 5781,
       "sha256Izvora": "739158766bc838ac0baf1748730801cbfd14df6c414cde1df6b1200e61f6be76"
     }
