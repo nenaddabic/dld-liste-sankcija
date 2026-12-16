@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "provjereno": "2026-12-15T19:59:29Z",
+  "provjereno": "2026-12-16T06:13:17Z",
   "izdanje": "liste-20261215-1959",
   "izdanjeNapravljeno": "2026-12-15T19:59:29Z",
   "fajl": "liste.json.gz",
@@ -13,17 +13,17 @@
       "kod": "UN",
       "naziv": "Savjet bezbjednosti UN — zbirna lista sankcija",
       "izvor": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
-      "datumListe": "2026-12-15",
-      "preuzeto": "2026-12-15T19:59:29Z",
+      "datumListe": "2026-12-16",
+      "preuzeto": "2026-12-16T06:13:17Z",
       "zapisa": 1008,
-      "sha256Izvora": "215aaccb226db6cf66905d7b30880da19a2acf4ebfa8dad2cd35fbb8746f7261"
+      "sha256Izvora": "0a647a54e22b483bc602889acbff278abf310786c71ad96b7ec9adabddac79aa"
     },
     {
       "kod": "EU",
       "naziv": "Evropska unija — zbirna lista finansijskih sankcija (FSF)",
       "izvor": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
       "datumListe": "2026-12-10",
-      "preuzeto": "2026-12-15T19:59:29Z",
+      "preuzeto": "2026-12-16T06:13:17Z",
       "zapisa": 6443,
       "sha256Izvora": "535dc79f649c22c939b4e8248bdbf5bacd12da3c220af627bba43a66b72449b4"
     },
@@ -32,7 +32,7 @@
       "naziv": "SAD, OFAC — lista SDN",
       "izvor": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML",
       "datumListe": "2026-12-15",
-      "preuzeto": "2026-12-15T19:59:29Z",
+      "preuzeto": "2026-12-16T06:13:17Z",
       "zapisa": 17737,
       "sha256Izvora": "ad1b13b6a99ad7405d35823e3415f71d249643a4bad0b49bc59a3937982442b5"
     },
@@ -41,7 +41,7 @@
       "naziv": "SAD, OFAC — zbirna lista ostalih (non-SDN)",
       "izvor": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/CONSOLIDATED.XML",
       "datumListe": "2026-11-04",
-      "preuzeto": "2026-12-15T19:59:29Z",
+      "preuzeto": "2026-12-16T06:13:17Z",
       "zapisa": 486,
       "sha256Izvora": "75ed6eade9412e478821b89c0f6b25a84ce64a2d0778e9af6bf9937ba006aa5a"
     },
@@ -50,7 +50,7 @@
       "naziv": "Ujedinjeno Kraljevstvo — UK Sanctions List",
       "izvor": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
       "datumListe": "2026-12-15",
-      "preuzeto": "2026-12-15T19:59:29Z",
+      "preuzeto": "2026-12-16T06:13:17Z",
       "zapisa": 5786,
       "sha256Izvora": "fc46bf555940aa2b13455766ed4752206177f7d0d8e276a4a9246c8a2fb06b0c"
     }
