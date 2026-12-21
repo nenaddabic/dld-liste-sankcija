@@ -1,29 +1,29 @@
 {
   "format": 1,
-  "provjereno": "2026-12-16T21:28:23Z",
-  "izdanje": "liste-20261216-2128",
-  "izdanjeNapravljeno": "2026-12-16T21:28:23Z",
+  "provjereno": "2026-12-21T21:23:08Z",
+  "izdanje": "liste-20261221-2123",
+  "izdanjeNapravljeno": "2026-12-21T21:23:08Z",
   "fajl": "liste.json.gz",
-  "adresa": "https://github.com/nenaddabic/dld-liste-sankcija/releases/download/liste-20261216-2128/liste.json.gz",
-  "velicina": 1417737,
-  "sha256": "e678fce24edd9feca926b7e142baca73f3738d9e13571b86a754dc4a84468733",
-  "sadrzajSha256": "683ec3271a72fc8754bee0ae3359e0b61b392104814a8229e303ebcb394c37d2",
+  "adresa": "https://github.com/nenaddabic/dld-liste-sankcija/releases/download/liste-20261221-2123/liste.json.gz",
+  "velicina": 1418734,
+  "sha256": "99759ca93b0a29c9212cd944cb9256533cea64b96d5620df6937a1b119e775cb",
+  "sadrzajSha256": "0d16ebf8e666d0e0b68dd05d21deead44b62668da2acb6f118c3d52b9e3ee668",
   "liste": [
     {
       "kod": "UN",
       "naziv": "Savjet bezbjednosti UN — zbirna lista sankcija",
       "izvor": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
-      "datumListe": "2026-12-16",
-      "preuzeto": "2026-12-16T21:28:23Z",
+      "datumListe": "2026-12-20",
+      "preuzeto": "2026-12-21T21:23:08Z",
       "zapisa": 1008,
-      "sha256Izvora": "0a647a54e22b483bc602889acbff278abf310786c71ad96b7ec9adabddac79aa"
+      "sha256Izvora": "0469c9fccb72ab53b9b5acb2197ca191f7e8d732295350ac7180391491c02538"
     },
     {
       "kod": "EU",
       "naziv": "Evropska unija — zbirna lista finansijskih sankcija (FSF)",
       "izvor": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw",
       "datumListe": "2026-12-16",
-      "preuzeto": "2026-12-16T21:28:23Z",
+      "preuzeto": "2026-12-21T21:23:08Z",
       "zapisa": 8009,
       "sha256Izvora": "af6edb0865138980c1c556cc32e0572da2fd8d9fef3d4cecc9555428f13a434a"
     },
@@ -31,28 +31,28 @@
       "kod": "OFAC",
       "naziv": "SAD, OFAC — lista SDN",
       "izvor": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN.XML",
-      "datumListe": "2026-12-16",
-      "preuzeto": "2026-12-16T21:28:23Z",
-      "zapisa": 17711,
-      "sha256Izvora": "64d8775bc27d7a81960410211359652771a6aebeac735d8388b37e4cc092becf"
+      "datumListe": "2026-12-18",
+      "preuzeto": "2026-12-21T21:23:08Z",
+      "zapisa": 17736,
+      "sha256Izvora": "85678d080394baa053f1cd85ad69e1a3586d781ea17e371e1cc9ef8de4623873"
     },
     {
       "kod": "OFAC-NS",
       "naziv": "SAD, OFAC — zbirna lista ostalih (non-SDN)",
       "izvor": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/CONSOLIDATED.XML",
       "datumListe": "2026-11-04",
-      "preuzeto": "2026-12-16T21:28:23Z",
+      "preuzeto": "2026-12-21T21:23:08Z",
       "zapisa": 486,
-      "sha256Izvora": "0a455d7ac097f4bed763bd93352b03098bcbd0fcc30c6eb1209f9445e4dc08be"
+      "sha256Izvora": "723ed2bb72f22e906ab307504339f3c08fdd49e536842720ee0e30ebf577d054"
     },
     {
       "kod": "UK",
       "naziv": "Ujedinjeno Kraljevstvo — UK Sanctions List",
       "izvor": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
-      "datumListe": "2026-12-16",
-      "preuzeto": "2026-12-16T21:28:23Z",
+      "datumListe": "2026-12-17",
+      "preuzeto": "2026-12-21T21:23:08Z",
       "zapisa": 5785,
-      "sha256Izvora": "93e319adacd66cf0a92293a7a33e9fdf74cabf3d7b67360e8cb802bda1c3a2dd"
+      "sha256Izvora": "414fc0ca0920d9c827e57f9c99904de99b3ad238ac600ed012267a6a761331fa"
     }
   ],
   "napomena": "Javne liste sankcija UN, EU, OFAC (SAD) i UK, sažete za program Dld (Studio DLD). Izvori su navedeni uz svaku listu."
